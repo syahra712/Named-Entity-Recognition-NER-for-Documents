@@ -198,7 +198,7 @@ The spaCy pipeline recognizes **18 OntoNotes entity types**:
 
 <div align="center">
 
-**Made with ❤️ at Bahria University**  
+  
 *Natural Language Processing · 2026*
 
 </div>
