@@ -1,0 +1,412 @@
+{
+  "spacy": {
+    "model": "spaCy en_core_web_sm",
+    "overall": {
+      "precision": 0.7685,
+      "recall": 0.7345,
+      "f1": 0.7511,
+      "tp": 83,
+      "fp": 25,
+      "fn": 30
+    },
+    "macro": {
+      "precision": 0.4891,
+      "recall": 0.5039,
+      "f1": 0.4798
+    },
+    "weighted": {
+      "precision": 0.7101,
+      "recall": 0.7345,
+      "f1": 0.7166
+    },
+    "per_class": {
+      "AWARD": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      },
+      "CARDINAL": {
+        "precision": 0.5714,
+        "recall": 0.6667,
+        "f1": 0.6154,
+        "support": 6,
+        "tp": 4,
+        "fp": 3,
+        "fn": 2
+      },
+      "DATE": {
+        "precision": 0.9333,
+        "recall": 0.875,
+        "f1": 0.9032,
+        "support": 16,
+        "tp": 14,
+        "fp": 1,
+        "fn": 2
+      },
+      "DISEASE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "EVENT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      },
+      "FAC": {
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "support": 3,
+        "tp": 1,
+        "fp": 1,
+        "fn": 2
+      },
+      "GPE": {
+        "precision": 0.9524,
+        "recall": 0.9524,
+        "f1": 0.9524,
+        "support": 21,
+        "tp": 20,
+        "fp": 1,
+        "fn": 1
+      },
+      "LAW": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "LOC": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      },
+      "MONEY": {
+        "precision": 0.5714,
+        "recall": 0.5714,
+        "f1": 0.5714,
+        "support": 7,
+        "tp": 4,
+        "fp": 3,
+        "fn": 3
+      },
+      "NORP": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "ORDINAL": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "support": 1,
+        "tp": 1,
+        "fp": 2,
+        "fn": 0
+      },
+      "ORG": {
+        "precision": 0.5,
+        "recall": 0.6667,
+        "f1": 0.5714,
+        "support": 18,
+        "tp": 12,
+        "fp": 12,
+        "fn": 6
+      },
+      "PERCENT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "PERSON": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20,
+        "tp": 20,
+        "fp": 1,
+        "fn": 0
+      },
+      "PRODUCT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "WORK_OF_ART": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "domain_results": {
+      "Technology": {
+        "precision": 0.8182,
+        "recall": 0.8182,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 2,
+        "fn": 2
+      },
+      "Medical": {
+        "precision": 0.8,
+        "recall": 0.7273,
+        "f1": 0.7619,
+        "tp": 8,
+        "fp": 2,
+        "fn": 3
+      },
+      "Legal": {
+        "precision": 0.5,
+        "recall": 0.5455,
+        "f1": 0.5217,
+        "tp": 6,
+        "fp": 6,
+        "fn": 5
+      },
+      "Finance": {
+        "precision": 0.8125,
+        "recall": 0.7647,
+        "f1": 0.7879,
+        "tp": 13,
+        "fp": 3,
+        "fn": 4
+      },
+      "Sports": {
+        "precision": 0.8462,
+        "recall": 0.7857,
+        "f1": 0.8148,
+        "tp": 11,
+        "fp": 2,
+        "fn": 3
+      },
+      "Science": {
+        "precision": 0.7143,
+        "recall": 0.6667,
+        "f1": 0.6897,
+        "tp": 10,
+        "fp": 4,
+        "fn": 5
+      },
+      "Entertainment": {
+        "precision": 0.6875,
+        "recall": 0.6111,
+        "f1": 0.6471,
+        "tp": 11,
+        "fp": 5,
+        "fn": 7
+      },
+      "Politics": {
+        "precision": 0.9412,
+        "recall": 0.9412,
+        "f1": 0.9412,
+        "tp": 16,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "inference_times": [
+      38.81502151489258,
+      26.27420425415039,
+      27.15301513671875,
+      33.36906433105469,
+      30.99513053894043,
+      24.66607093811035,
+      26.2451171875,
+      28.81908416748047
+    ],
+    "tp": 83,
+    "fp": 25,
+    "fn": 30
+  },
+  "bert": {
+    "model": "BERT NER (dslim/bert-base-NER)",
+    "overall": {
+      "precision": 0.5326,
+      "recall": 0.8033,
+      "f1": 0.6405,
+      "tp": 49,
+      "fp": 43,
+      "fn": 12
+    },
+    "macro": {
+      "precision": 0.3956,
+      "recall": 0.4994,
+      "f1": 0.4397
+    },
+    "weighted": {
+      "precision": 0.6327,
+      "recall": 0.8033,
+      "f1": 0.7052
+    },
+    "per_class": {
+      "GPE": {
+        "precision": 0.7407,
+        "recall": 0.9524,
+        "f1": 0.8333,
+        "support": 21,
+        "tp": 20,
+        "fp": 7,
+        "fn": 1
+      },
+      "LOC": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "MISC": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "tp": 0,
+        "fp": 14,
+        "fn": 0
+      },
+      "ORG": {
+        "precision": 0.85,
+        "recall": 0.9444,
+        "f1": 0.8947,
+        "support": 18,
+        "tp": 17,
+        "fp": 3,
+        "fn": 1
+      },
+      "PERSON": {
+        "precision": 0.3871,
+        "recall": 0.6,
+        "f1": 0.4706,
+        "support": 20,
+        "tp": 12,
+        "fp": 19,
+        "fn": 8
+      }
+    },
+    "domain_results": {
+      "Technology": {
+        "precision": 0.7778,
+        "recall": 0.875,
+        "f1": 0.8235,
+        "tp": 7,
+        "fp": 2,
+        "fn": 1
+      },
+      "Medical": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "tp": 4,
+        "fp": 2,
+        "fn": 0
+      },
+      "Legal": {
+        "precision": 0.7,
+        "recall": 0.875,
+        "f1": 0.7778,
+        "tp": 7,
+        "fp": 3,
+        "fn": 1
+      },
+      "Finance": {
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1
+      },
+      "Sports": {
+        "precision": 0.3571,
+        "recall": 0.7143,
+        "f1": 0.4762,
+        "tp": 5,
+        "fp": 9,
+        "fn": 2
+      },
+      "Science": {
+        "precision": 0.5455,
+        "recall": 0.75,
+        "f1": 0.6316,
+        "tp": 6,
+        "fp": 5,
+        "fn": 2
+      },
+      "Entertainment": {
+        "precision": 0.35,
+        "recall": 0.7778,
+        "f1": 0.4828,
+        "tp": 7,
+        "fp": 13,
+        "fn": 2
+      },
+      "Politics": {
+        "precision": 0.4706,
+        "recall": 0.7273,
+        "f1": 0.5714,
+        "tp": 8,
+        "fp": 9,
+        "fn": 3
+      }
+    },
+    "inference_times": [
+      357.3479652404785,
+      213.26613426208496,
+      200.6509304046631,
+      244.59600448608398,
+      250.68402290344238,
+      252.17008590698242,
+      230.11231422424316,
+      269.72484588623047
+    ],
+    "tp": 49,
+    "fp": 43,
+    "fn": 12
+  },
+  "sentence_level": {
+    "precision": 0.3889,
+    "recall": 0.3889,
+    "f1": 0.3889,
+    "tp": 14,
+    "fp": 22,
+    "fn": 22
+  }
+}
